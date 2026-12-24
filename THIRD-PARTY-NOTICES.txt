@@ -1,0 +1,38 @@
+YouTube Downloader — сторонние компоненты
+==========================================
+
+Приложение использует следующие программы. Они распространяются отдельно
+от самого YouTube Downloader и под своими лицензиями.
+
+1. yt-dlp
+   Версия: 2026.11.23
+   Назначение: загрузка видео и извлечение форматов YouTube.
+   Лицензия: Unlicense (общественное достояние).
+   Исходный код: https://github.com/yt-dlp/yt-dlp
+   Лицензия: https://github.com/yt-dlp/yt-dlp/blob/master/LICENSE
+
+2. FFmpeg (essentials build от gyan.dev)
+   Версия: 9.0.1
+   Назначение: объединение и перепаковка потоков без перекодирования,
+   извлечение аудио в M4A/MP3 и удаление звуковой дорожки из видео.
+   Лицензия: GNU General Public License v3 (сборка собрана с --enable-gpl
+   --enable-version3).
+   Исходный код FFmpeg: https://ffmpeg.org/download.html
+   Сборка и её исходники: https://www.gyan.dev/ffmpeg/builds/
+   Использованный бинарник (ffmpeg.exe из essentials-архива):
+   https://github.com/GyanD/codexffmpeg/releases/tag/9.0.1
+   SHA-256: 72a489eccd008c2ec2c0a5856c5c75bc3d8bbfa90166c4566865c246445e6aa3
+   Текст GPLv3: https://www.gnu.org/licenses/gpl-3.0.html
+
+3. Deno
+   Версия: 2.9.8
+   Назначение: JavaScript-движок для современного алгоритма извлечения
+   YouTube в yt-dlp.
+   Лицензия: MIT.
+   Исходный код: https://github.com/denoland/deno
+   Лицензия: https://github.com/denoland/deno/blob/main/LICENSE.md
+
+Иконка приложения создана специально для этого проекта.
+
+YouTube является товарным знаком Google LLC. Проект не связан с Google
+и не одобрен ею.

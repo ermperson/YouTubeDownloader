@@ -269,9 +269,9 @@ namespace YouTubeDownloader
             _aboutLink.LinkBehavior = LinkBehavior.HoverUnderline;
             _aboutLink.BackColor = Color.Transparent;
             _aboutLink.AutoSize = true;
-            _aboutLink.LinkClicked += delegate { OpenUrl(AppInfo.AboutUrl); };
+            _aboutLink.LinkClicked += delegate { ShowAboutChoice(); };
             _header.Controls.Add(_aboutLink);
-            _toolTip.SetToolTip(_aboutLink, Loc.T("Открыть Telegram-канал автора", "Open the author's Telegram channel"));
+            _toolTip.SetToolTip(_aboutLink, Loc.T("О программе: Telegram и GitHub", "About: Telegram and GitHub"));
 
             _appVersionLabel = new Label();
             _appVersionLabel.Text = "Version: " + AppInfo.Version;
@@ -774,6 +774,12 @@ namespace YouTubeDownloader
 
             _languageMenu = menu;
             menu.Show(_languageLink, new Point(0, _languageLink.Height));
+        }
+
+        private void ShowAboutChoice()
+        {
+            string url = AboutDialog.ShowChoice(this);
+            if (!string.IsNullOrEmpty(url)) OpenUrl(url);
         }
 
         private void ChooseLanguage(string language, ContextMenuStrip menu)

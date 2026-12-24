@@ -71,5 +71,6 @@ namespace YouTubeDownloader
     {
         public const string Version = "1.001";
         public const string AboutUrl = "https://t.me/PetrErmolaevVFX/134";
+        public const string RepositoryUrl = "https://github.com/ermperson/YouTubeDownloader";
     }
 }

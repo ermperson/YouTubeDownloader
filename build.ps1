@@ -22,6 +22,7 @@ try {
         "src\YtDlpService.cs",
         "src\History.cs",
         "src\Controls.cs",
+        "src\AboutDialog.cs",
         "src\MainForm.cs"
     )
 
